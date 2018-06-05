@@ -18,10 +18,35 @@ Have the following values handy before configuring your IRC client.
 ```
 
 ### Client: ZNC Bouncer
-h/t [@Hack5190](https://github.com/Hack5190)
 
 * Under the 'Networks' section in user settings, click 'Add'.
 * In 'Servers of this IRC network' enter: `<host> +<port> <xoxp-token>`
 * In 'Trusted SSL fingerprints of this IRC network' enter: `<ssl-fingerprint>`
 * Save
 * Connect to ZNC w/your client and enjoy 
+
+### Client: HexChat
+
+* Under 'HexCHat' select 'Network List', then 'Add'
+* In 'Servers' area enter `<host>/<port>`
+  * Check (enable) 'Use SSL for all the servers on this network'
+  * Check (enable) 'Accept invalid SSL certificates'
+* In 'User name' enter your workspace username
+* For 'Login method' select 'Server Password (/PASS command)'
+* In 'Password' enter your <xoxp-token>
+* Close
+* Connect to irslackd
+
+### Client: Textual v7
+
+* Click the '+' (lower left) to "Add Server"
+* Under 'General'
+  * Connection Name: Workspace Name
+  * Sever Address:  `<host>`
+  * Port: `<port>`
+  * Port: check (enable) 'Connect Securely'
+  * Server Password: <xoxp-token>
+* Under 'Identity'
+  * Username: enter your workspace username
+* Save
+* Connect to irslackd
