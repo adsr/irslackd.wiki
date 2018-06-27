@@ -33,7 +33,7 @@ Have the following values handy before configuring your IRC client.
   * Check (enable) 'Accept invalid SSL certificates'
 * In 'User name' enter your workspace username
 * For 'Login method' select 'Server Password (/PASS command)'
-* In 'Password' enter your <xoxp-token>
+* In 'Password' enter your `<xoxp-token>`
 * Close
 * Connect to irslackd
 
@@ -45,7 +45,7 @@ Have the following values handy before configuring your IRC client.
   * Sever Address:  `<host>`
   * Port: `<port>`
   * Port: check (enable) 'Connect Securely'
-  * Server Password: <xoxp-token>
+  * Server Password: `<xoxp-token>`
 * Under 'Identity'
   * Username: enter your workspace username
 * Save
