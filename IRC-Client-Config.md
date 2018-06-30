@@ -50,3 +50,11 @@ Have the following values handy before configuring your IRC client.
   * Username: enter your workspace username
 * Save
 * Connect to irslackd
+
+### Preferences
+
+The following preferences can be appended to `<xoxp-token>`. For example, to disable reactions and threads, use `<xoxp-token> no-reactions no-threads` instead of `<xoxp-token>`.
+
+* `no-reactions` disable reactions
+* `no-threads` disable threads
+* `debug-chan` join the debug channel `+irslackd` at connect time which prints errors
