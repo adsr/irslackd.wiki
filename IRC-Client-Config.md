@@ -14,6 +14,8 @@ The following preferences can be appended to `<xoxp-token>`. For example, to dis
 * `no-reactions` disable reactions
 * `no-threads` disable threads
 * `debug-chan` join the debug channel `+irslackd` at connect time which prints errors
+* `typing-notifications` send and receive typing notifications via `CTCP TYPING` messages
+* `presence` monitor user presence changes using voice/devoice (`+v/-v`) `CHAN MODE` messages
 
 ### Client: WeeChat
 
