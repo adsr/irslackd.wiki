@@ -79,7 +79,7 @@ You will find `<xoxc-token>` in a request field called `token`. It should look s
 
     xoxc-000000000000-000000000000-000000000000-000000000x000xx0x00x0x00xx0xx0000x0xx0xx0x000x0000000x00xx00x0xx
 
-Next copy the value of the `Cookie` request header verbatim. (Avoid using Chrome's "Copy value" function which appears to do some decoding/filtering.) It should look something like the following:
+Next, copy the value of the `Cookie` request header verbatim. Each of the field values should be URL-encoded. (If you're unfamiliar, there should be some percent signs (`%`) in the strings.) Avoid using Chrome's "Copy value" function which appears to apply URL-decoding. The situation is similar in Firefox, except the value is also displayed with URL-decoding, so you'll have to manually URL-encode the fields. A web site like www.urlencoder.org may help. The final value should look something like the following:
 
     b=.0xxxx0x0xxxxxxxxxxx0000x0; d-s=0000000000; d=x00xxXXXXX0XxX0xxxxxx%0XxXxXX0XxXxXX%0XxXXX000XXXXXXXx0xx0xx0XxXxxxxx00x0xxxxxxx%0XXXx00XxxxX0xXxXXxxxXXx0xx%0XXXX0xXxXxxxXXx%0XXXXxxX0xxX0xxXxXXXX0X0X%0XXxxX0xxXXxx0XX0XxXx0XXXXx0XxXxXxXxXXxx0Xx%0X; lc=0000000000; x=0xxxx0x0xxxxxxxxxxx0000x0.0000000000
 
